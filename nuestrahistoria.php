@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nuestra Historia</title>
+  <meta name="description" content="Conoce la historia, hitos y legado de [Nombre de la Institución]." />
+  <meta property="og:title" content="Historia – [Nombre de la Institución]" />
+  <meta property="og:description" content="Conoce la historia, hitos y legado de [Nombre de la Institución]." />
+  <meta name="theme-color" content="#0f766e" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-[#172742] to-black text-gray-100 font-sans">
+  
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-[#0b1215]/85 border-b border-white/10">
+    <div class="max-w-6xl mx-auto flex justify-between items-center py-3 px-4">
+      <div class="flex items-center gap-2 font-bold">
+        <a href="./index.php">
+          <img src="./assets/logo.png" alt="Logo" class="w-10 h-10 rounded-lg">
+        </a>
+        <span></span>
+      </div>
+      <nav>
+        <button class="md:hidden px-3 py-2 border rounded-lg border-gray-700 bg-[#0f1a1f] text-gray-100" aria-expanded="false" aria-controls="menu" onclick="toggleMenu(this)">☰</button>
+        <ul id="menu" class="hidden md:flex gap-4">
+          <li><a href="./index.php" class="px-3 py-2 rounded-full text-white hover:bg-white/10">Inicio</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative py-20 overflow-hidden">
+    <div class="absolute inset-x-0 -top-20 h-96 bg-[radial-gradient(circle,_rgba(14,42,165,0.35)_0%,_transparent_70%)] blur-3xl"></div>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 px-4 items-center relative z-10">
+      <div>
+        <span class="uppercase text-sm tracking-widest text-gray-400">Desde 1978</span>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mt-2">Escuela de Suboficiales y Agentes <span class="text-gray-400">"Agente Juan José Vides"</span></h1>
+        <p class="text-gray-400 mt-3">"Cimentar el saber para cumplir con el deber"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="bg-[#0f1a1f] shadow-lg rounded-2xl p-6 border border-white/10 hover:-translate-y-1 transition">
+        <h3 class="text-2xl font-semibold mb-4">Nuestra historia:</h3>
+        <p class="text-gray-400">
+          La Escuela de Suboficiales y Agentes “Agente Juan José Vides” fue creada el 14 de septiembre de 1978 por Resolución N.º 40 de la Jefatura de Policía de Tucumán. 
+          Funciona actualmente en calle Italia 2605, dentro del predio de Jefatura en San Miguel de Tucumán, y depende administrativamente del Ministerio de Seguridad, y académicamente del Ministerio de Educación de la Provincia desde 2019.
+          <br><br>
+          En 2018, la institución adecuó su plan de estudios al Marco de Referencia Nacional para la Formación del Agente de Policía (Res. CFE N.º 334/18), obteniendo aprobación oficial a través de la Resolución Ministerial N.º 1613/5. Desde entonces,
+          sus egresados reciben certificación profesional de nivel III como Agentes de Policía.
+          <br><br>
+          Ese mismo año, y en homenaje a la vocación de servicio, la escuela adoptó oficialmente el nombre de “Agente Juan José Vides” mediante Resolución N.º 3078/2018.
+          <br><br>
+          En 2020, obtuvo su Código Único de Establecimiento (CUE N.º 9002389), integrándose plenamente al sistema educativo provincial como institución formadora de futuros policías, con estándares académicos y operativos reconocidos a nivel nacional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- AUTORIDADES -->
+<section class="py-12 text-center">
+  <div class="max-w-5xl mx-auto px-4">
+    <h3 class="text-2xl font-bold mb-8">Autoridades</h3>
+    <div class="flex flex-wrap justify-center gap-12">
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-80 hover:-translate-y-1 transition">
+        <img src="./assets/Jpol23.jpg" alt="Foto Director" 
+             class="w-40 h-40 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Jefe de Policía de la Provincia de Tucumán</h4>
+        <p class="text-gray-400 mt-1">Comisario General: Lic. Girvau Olleta Joaquín Alfredo</p>
+      </div>
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-80 hover:-translate-y-1 transition">
+        <img src="./assets/SJpol23.jpg" alt="Foto Subdirector" 
+             class="w-40 h-40 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Subjefe de Policía de la Provincia</h4>
+        <p class="text-gray-400 mt-1">Comisario General: Dr. Yñigo Roque Rodolfo</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-12 text-center">
+  <div class="max-w-5xl mx-auto px-4">
+    <h3 class="text-2xl font-bold mb-8"></h3>
+    <div class="flex flex-wrap justify-center gap-12">
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-80 hover:-translate-y-1 transition">
+        <img src="./assets/Directorgeneral.PNG" alt="Foto Director" 
+             class="w-40 h-40 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Director General de Institutos e Instrucción</h4>
+        <p class="text-gray-400 mt-1">Comisario General: Dadín Claudio Néstor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 text-center">
+  <div class="max-w-5xl mx-auto px-4">
+    <h3 class="text-2xl font-bold mb-8"></h3>
+    <div class="flex flex-wrap justify-center gap-12">
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-80 hover:-translate-y-1 transition">
+        <img src="./assets/directora.PNG" alt="Foto Director" 
+             class="w-40 h-40 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Directora de la Escuela de Suboficiales y Agentes: "Agente Juan José Vides"</h4>
+        <p class="text-gray-400 mt-1">Comisario Principal: Torres Gabriela</p>
+      </div>
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-80 hover:-translate-y-1 transition">
+        <img src="./assets/subdirector.PNG" alt="Foto Subdirector" 
+             class="w-40 h-40 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Subdirector de la Escuela de Suboficiales y Agentes: "Agente Juan José Vides"</h4>
+        <p class="text-gray-400 mt-1">Subcomisario: Albornoz Daniel</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 
+<section class="py-12 text-center">
+  <div class="max-w-7xl mx-auto px-4">
+    <h3 class="text-2xl font-bold mb-8"></h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center">
+      
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-72 hover:-translate-y-1 transition">
+        <img src="/assets/Jpol23.jpg" alt="Foto Director"
+             class="w-36 h-36 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Jefe de Policía</h4>
+        <p class="text-gray-400 mt-1">Comisario General: Joaquín Alfredo Girvau Olleta</p>
+      </div>
+
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-72 hover:-translate-y-1 transition">
+        <img src="/assets/SJpol23.jpg" alt="Foto Subjefe"
+             class="w-36 h-36 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Subjefe de Policía</h4>
+        <p class="text-gray-400 mt-1">Comisario General: Abogado Iñigo Roque Rodolfo</p>
+      </div>
+
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-72 hover:-translate-y-1 transition">
+        <img src="https://via.placeholder.com/150" alt="Foto Director Escuela"
+             class="w-36 h-36 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Director de la Escuela</h4>
+        <p class="text-gray-400 mt-1">Comisario Principal</p>
+      </div>
+
+      <div class="bg-[#0f1a1f] border border-white/10 rounded-2xl shadow-lg p-6 w-72 hover:-translate-y-1 transition">
+        <img src="https://via.placeholder.com/150" alt="Foto Subdirector Escuela"
+             class="w-36 h-36 mx-auto rounded-full shadow-lg object-cover mb-4">
+        <h4 class="text-xl font-semibold">Subdirector de la Escuela</h4>
+        <p class="text-gray-400 mt-1">Subcomisario</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+-->
+
+
+  <!-- FOOTER -->
+  <footer class="py-10 text-center text-gray-400">
+    <small>© <span id="year"></span> Sistema de gestión</small>
+  </footer>
+
+  <script>
+    function toggleMenu(btn){
+      const menu = document.getElementById('menu');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !expanded);
+      menu.classList.toggle('hidden');
+      menu.classList.toggle('flex', !expanded);
+      menu.classList.toggle('flex-col', !expanded);
+      menu.classList.toggle('absolute', !expanded);
+      menu.classList.toggle('bg-[#0f1a1f]', !expanded);
+      menu.classList.toggle('p-4', !expanded);
+      menu.classList.toggle('rounded-xl', !expanded);
+      menu.classList.toggle('shadow-lg', !expanded);
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
